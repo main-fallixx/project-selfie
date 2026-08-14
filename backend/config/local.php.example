@@ -1,0 +1,11 @@
+<?php
+// Copy this file to local.php and fill in your XAMPP or Hostinger values.
+// local.php is ignored by Git and must never be uploaded to a public folder.
+return [
+    'db_host' => 'localhost',
+    'db_name' => 'selfiepetti',
+    'db_user' => 'root',       // XAMPP default
+    'db_password' => '',       // XAMPP default
+    'frontend_origin' => 'http://localhost:5173',
+    'upload_base_url' => 'http://localhost/selfiepetti/backend/uploads',
+];
